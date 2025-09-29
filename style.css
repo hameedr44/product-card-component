@@ -1,0 +1,90 @@
+/* General styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Kumbh Sans", sans-serif;
+  background: hsl(185, 75%, 39%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Card container */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Card Header */
+.card-header {
+  position: relative;
+}
+
+.bg-pattern {
+  width: 100%;
+  display: block;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Card Body */
+.card-body {
+  padding: 60px 20px 20px;
+}
+
+.card-body h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: hsl(229, 23%, 23%);
+}
+
+.card-body h2 span {
+  font-weight: 400;
+  color: hsl(227, 10%, 46%);
+  margin-left: 5px;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: hsl(227, 10%, 46%);
+  margin-top: 5px;
+}
+
+/* Card Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.card-footer h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: hsl(229, 23%, 23%);
+}
+
+.card-footer p {
+  font-size: 12px;
+  color: hsl(227, 10%, 46%);
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
